@@ -1,2 +1,12 @@
-import cv2
-img = cv2.imread()
+import numpy as np 
+
+img = np.array([
+    [0,50,100,150,250],
+    [50,100,150,200,100],
+    [0, 0, 0, 0, 0],
+    [10, 30, 50, 100, 100],
+    [250, 250, 250, 250,100]
+])
+
+cropped =img[1:4, 1:4]
+print(cropped)
