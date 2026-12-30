@@ -1,12 +1,9 @@
 import numpy as np 
 
-img = np.array([
-    [0,50,100,150,250],
-    [50,100,150,200,100],
-    [0, 0, 0, 0, 0],
-    [10, 30, 50, 100, 100],
-    [250, 250, 250, 250,100]
-])
+arr = np.array([1,2,3,4,5])
 
-cropped =img[1:4, 1:4]
-print(cropped)
+print(arr + 1)
+print(arr-2)
+print(arr*2)
+print(arr/5)
+
